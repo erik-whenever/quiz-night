@@ -6,42 +6,42 @@
   "name": "Poppeyeflipp",
   "country": "se",
   "rank_name": "Vanguard",
-  "star_level": 4,
+  "star_level": 3,
   "is_new_player": false,
-  "mmr": 1626,
-  "foc_mmr": 1626,
+  "mmr": 1573,
+  "foc_mmr": 1573,
   "mw_mmr": 1515,
-  "last_played": "16/11/2026",
-  "gpm": 501,
-  "xpm": 520,
-  "avg_kda": 4.16,
+  "last_played": "22/11/2026",
+  "gpm": 502,
+  "xpm": 521,
+  "avg_kda": 4.15,
   "avg_dpm": 522,
-  "win_rate": 51.0,
-  "matches": 675,
-  "total_kills": 5104,
-  "total_deaths": 3847,
-  "total_assists": 10889,
-  "total_creep_kills": 66655,
-  "total_neutral_kills": 36111,
-  "total_buybacks": 163,
+  "win_rate": 50.7,
+  "matches": 680,
+  "total_kills": 5141,
+  "total_deaths": 3873,
+  "total_assists": 10951,
+  "total_creep_kills": 67199,
+  "total_neutral_kills": 36553,
+  "total_buybacks": 165,
   "all_time_record": {
    "mvps": 0,
    "annihilations": 0,
    "smackdowns": 0,
    "killstreak": 21,
-   "wards_placed": 5665,
+   "wards_placed": 5684,
    "wards_destroyed": 0,
-   "gold_earned": 8406097
+   "gold_earned": 8476369
   },
   "top_roles": [
    {
     "role": "Jungle",
-    "matches": 149,
+    "matches": 152,
     "win_rate": "56%"
    },
    {
     "role": "Carry",
-    "matches": 140,
+    "matches": 141,
     "win_rate": "50%"
    },
    {
@@ -53,31 +53,6 @@
   "mmr_history": {
    "foc": {
     "points": [
-     {
-      "game_id": 12683442,
-      "time": "2026-10-18T20:17:41.430000+00:00",
-      "mmr": 1657.4
-     },
-     {
-      "game_id": 12702394,
-      "time": "2026-10-19T12:14:52.210000+00:00",
-      "mmr": 1674.6
-     },
-     {
-      "game_id": 12703962,
-      "time": "2026-10-19T12:59:21.710000+00:00",
-      "mmr": 1688.4
-     },
-     {
-      "game_id": 12713770,
-      "time": "2026-10-19T16:44:12.060000+00:00",
-      "mmr": 1671.5
-     },
-     {
-      "game_id": 12716978,
-      "time": "2026-10-19T17:31:15.850000+00:00",
-      "mmr": 1655.1
-     },
      {
       "game_id": 12719702,
       "time": "2026-10-19T18:47:11.190000+00:00",
@@ -534,9 +509,34 @@
       "mmr": 1646.3
      },
      {
-      "game_id": 13753428,
-      "time": "2026-11-16T23:02:38.210000+00:00",
+      "game_id": 13913944,
+      "time": "2026-11-21T15:16:56.210000+00:00",
       "mmr": 1626.4
+     },
+     {
+      "game_id": 13915672,
+      "time": "2026-11-21T15:56:43.870000+00:00",
+      "mmr": 1643.6
+     },
+     {
+      "game_id": 13919496,
+      "time": "2026-11-21T17:15:45.240000+00:00",
+      "mmr": 1626.0
+     },
+     {
+      "game_id": 13925260,
+      "time": "2026-11-21T20:16:48.440000+00:00",
+      "mmr": 1608.9
+     },
+     {
+      "game_id": 13966648,
+      "time": "2026-11-22T21:18:58.170000+00:00",
+      "mmr": 1590.5
+     },
+     {
+      "game_id": 13966648,
+      "time": "2026-11-22T22:02:56.170000+00:00",
+      "mmr": 1572.9
      }
     ],
     "games": 96
@@ -663,8 +663,8 @@
   {
    "offset": 650,
    "status": 200,
-   "got": 25,
-   "new": 25,
+   "got": 30,
+   "new": 30,
    "has_more": false
   }
  ],
@@ -673,8 +673,103 @@
   "matches",
   "has_more"
  ],
- "matchCount": 675,
+ "matchCount": 680,
  "matches": [
+  {
+   "game_id": 13966648,
+   "date": "2026-11-22T21:18:58.1700000Z",
+   "hero_name": "Bombardier",
+   "kda": "17/7/17",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 25,
+   "hero_id": 3209,
+   "won": false,
+   "duration": "43:58",
+   "gpm": 611,
+   "net_worth": 26843,
+   "xpm": 737,
+   "rating_change": -17.6,
+   "kills": 17,
+   "deaths": 7,
+   "assists": 17
+  },
+  {
+   "game_id": 13925260,
+   "date": "2026-11-21T20:16:48.4400000Z",
+   "hero_name": "Predator",
+   "kda": "5/9/9",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 16,
+   "hero_id": 3227,
+   "won": false,
+   "duration": "29:48",
+   "gpm": 498,
+   "net_worth": 14831,
+   "xpm": 480,
+   "rating_change": -18.4,
+   "kills": 5,
+   "deaths": 9,
+   "assists": 9
+  },
+  {
+   "game_id": 13919496,
+   "date": "2026-11-21T17:15:45.2400000Z",
+   "hero_name": "Solstice",
+   "kda": "4/2/1",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 14,
+   "hero_id": 1918,
+   "won": false,
+   "duration": "26:45",
+   "gpm": 403,
+   "net_worth": 10781,
+   "xpm": 429,
+   "rating_change": -17.2,
+   "kills": 4,
+   "deaths": 2,
+   "assists": 1
+  },
+  {
+   "game_id": 13915672,
+   "date": "2026-11-21T15:56:43.8700000Z",
+   "hero_name": "Solstice",
+   "kda": "4/6/9",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 18,
+   "hero_id": 1918,
+   "won": false,
+   "duration": "32:43",
+   "gpm": 430,
+   "net_worth": 14078,
+   "xpm": 522,
+   "rating_change": -17.6,
+   "kills": 4,
+   "deaths": 6,
+   "assists": 9
+  },
+  {
+   "game_id": 13913944,
+   "date": "2026-11-21T15:16:56.2100000Z",
+   "hero_name": "Zephyr",
+   "kda": "7/2/26",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 19,
+   "hero_id": 2184,
+   "won": true,
+   "duration": "28:56",
+   "gpm": 741,
+   "net_worth": 21431,
+   "xpm": 671,
+   "rating_change": 17.2,
+   "kills": 7,
+   "deaths": 2,
+   "assists": 26
+  },
   {
    "game_id": 13753428,
    "date": "2026-11-16T22:33:19.2100000Z",
@@ -13118,5 +13213,5 @@
    "assists": 20
   }
  ],
- "fetchedAt": "2026-11-19T13:49Z"
+ "fetchedAt": "2026-11-26T14:20Z"
 }
