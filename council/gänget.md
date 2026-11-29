@@ -21,6 +21,18 @@ Vem som är vem (riktiga namn/smeknamn) och vilket HoN-namn som hör ihop med vi
 
 Personliga frågor kan formuleras med spelarnamnen ("Vem av bmwlover123 och högerback…") tills kopplingen till riktiga namn finns.
 
+### WoW Forever (från Erik 2026-11-29)
+Gänget spelar också **World of Warcraft: Forever** (EU), alla i guilden ❮BOMB SQUAD❯. Erik spelar night elf druid.
+Vem som äger vilken karaktär är inte angivet (Höger Back är troligen högerback i HoN, men anta inget).
+Statistiken hämtas dagligen av `sync-wow.yml` till `council/data/wow/` och `council/data/wow-topplista.md`.
+
+**WoW Forever-karaktärer (förnamn efternamn):**
+- Boss Top
+- Dazed Nconfused
+- Höger Back
+- Crusse Bulle
+- Ett Sextre
+
 ## Frågor vi gillar (2026-10-28)
 - Allmänna quizfrågor
 - **Mycket mat**: rätter, råvaror, kök från olika länder, kockar, matkultur

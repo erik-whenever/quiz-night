@@ -39,6 +39,14 @@ Du tar fram veckans frågor. Du är noggrann med fakta (Erik faktagranskar allt)
 
 Bra gängfrågor räknas fram ur matchhistoriken (rullande 24 h, svitar, sessioner, hjälte med flest förluster per spelare, duos, femstack, veckodagar). Skriv svaret i detalj i `source` och lägg nya siffror i `council/data/hon-svar.md`. Återanvänd aldrig en gängfråga som redan körts, och kolla att datan är färsk (`fetchedAt`); kör `sync-stats.yml` vid behov.
 
+## WoW Forever-frågor (Erik 2026-11-29)
+Gänget spelar WoW Forever (karaktärer i `gänget.md`). `sync-wow.yml` hämtar varje morgon Blizzards statistikflik
+till `council/data/wow/` och gör `council/data/wow-topplista.md` med gänget rankat per räknare, totalt och senaste 7 dagarna.
+- **Leta efter det pinsamma och roliga**, inte level/gear: dödsfall per orsak (fall, drunkning, lava, fatigue, andra spelare, en viss boss), drinkar och mat, hearthstone/flight paths, abandonade quests, critters dödade, emotes/kramar om de finns.
+- **"Sedan förra quizet"** är guld: ta skillnaden mellan snapshoten närmast förra quizkvällen och nu (`history` i rådatan, bara ändrade räknare per dag).
+- Jämför gärna med hela Forever (t.ex. snitt per karaktär på aotc.gg/forever/stats) i stället för exakta siffror: "Ligger Höger Back över eller under snittet i drinkar?"
+- Samma regler som HoN: inga huvudräkningsfrågor, svaret i `source`, gängfrågor återanvänds aldrig. Använd karaktärsnamnen tills Erik sagt vem som är vem.
+
 ## Lagerset (när inget quiz är beställt)
 Håll ett lager av färdiga set så Erik alltid har något att köra. Ett set per körning, rotera teman efter `council/gänget.md`:
 mat → HoN (gänget) → tv-seriecitat ("vem sa det?" / "vilken serie?") → HoN (gänget) → allmänt → CS2 → mat …
