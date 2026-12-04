@@ -6,43 +6,43 @@
   "name": "Poppeyeflipp",
   "country": "se",
   "rank_name": "Vanguard",
-  "star_level": 3,
+  "star_level": 4,
   "is_new_player": false,
-  "mmr": 1573,
-  "foc_mmr": 1573,
+  "mmr": 1592,
+  "foc_mmr": 1592,
   "mw_mmr": 1515,
-  "last_played": "22/11/2026",
-  "gpm": 502,
+  "last_played": "01/12/2026",
+  "gpm": 501,
   "xpm": 521,
-  "avg_kda": 4.15,
-  "avg_dpm": 522,
-  "win_rate": 50.7,
-  "matches": 680,
-  "total_kills": 5141,
-  "total_deaths": 3873,
-  "total_assists": 10951,
-  "total_creep_kills": 67199,
-  "total_neutral_kills": 36553,
-  "total_buybacks": 165,
+  "avg_kda": 4.14,
+  "avg_dpm": 521,
+  "win_rate": 50.8,
+  "matches": 685,
+  "total_kills": 5170,
+  "total_deaths": 3917,
+  "total_assists": 11035,
+  "total_creep_kills": 67805,
+  "total_neutral_kills": 36927,
+  "total_buybacks": 168,
   "all_time_record": {
    "mvps": 0,
    "annihilations": 0,
    "smackdowns": 0,
    "killstreak": 21,
-   "wards_placed": 5684,
+   "wards_placed": 5746,
    "wards_destroyed": 0,
-   "gold_earned": 8476369
+   "gold_earned": 8553932
   },
   "top_roles": [
    {
     "role": "Jungle",
-    "matches": 152,
+    "matches": 153,
     "win_rate": "56%"
    },
    {
     "role": "Carry",
-    "matches": 141,
-    "win_rate": "50%"
+    "matches": 144,
+    "win_rate": "49%"
    },
    {
     "role": "HardSupport",
@@ -53,31 +53,6 @@
   "mmr_history": {
    "foc": {
     "points": [
-     {
-      "game_id": 12719702,
-      "time": "2026-10-19T18:47:11.190000+00:00",
-      "mmr": 1637.0
-     },
-     {
-      "game_id": 12721330,
-      "time": "2026-10-19T19:30:13.950000+00:00",
-      "mmr": 1654.2
-     },
-     {
-      "game_id": 12722878,
-      "time": "2026-10-19T20:28:34.270000+00:00",
-      "mmr": 1664.1
-     },
-     {
-      "game_id": 12724086,
-      "time": "2026-10-19T21:07:45.170000+00:00",
-      "mmr": 1675.4
-     },
-     {
-      "game_id": 12761278,
-      "time": "2026-10-20T20:43:48.320000+00:00",
-      "mmr": 1690.6
-     },
      {
       "game_id": 12798246,
       "time": "2026-10-21T19:34:40.670000+00:00",
@@ -534,9 +509,34 @@
       "mmr": 1590.5
      },
      {
-      "game_id": 13966648,
-      "time": "2026-11-22T22:02:56.170000+00:00",
+      "game_id": 14210148,
+      "time": "2026-11-29T20:49:53.170000+00:00",
       "mmr": 1572.9
+     },
+     {
+      "game_id": 14242492,
+      "time": "2026-11-30T20:26:30.970000+00:00",
+      "mmr": 1592.2
+     },
+     {
+      "game_id": 14243764,
+      "time": "2026-11-30T21:11:05.080000+00:00",
+      "mmr": 1609.9
+     },
+     {
+      "game_id": 14272512,
+      "time": "2026-12-01T18:35:46.370000+00:00",
+      "mmr": 1592.2
+     },
+     {
+      "game_id": 14274640,
+      "time": "2026-12-01T19:41:31.500000+00:00",
+      "mmr": 1609.5
+     },
+     {
+      "game_id": 14274640,
+      "time": "2026-12-01T20:19:02.500000+00:00",
+      "mmr": 1592.2
      }
     ],
     "games": 96
@@ -576,8 +576,8 @@
    "penalty_level": "Chad",
    "penalty_points": 0,
    "abandons": 0,
-   "avoided": 3,
-   "muted": 86,
+   "avoided": 2,
+   "muted": 87,
    "kicks": 0
   }
  },
@@ -663,8 +663,8 @@
   {
    "offset": 650,
    "status": 200,
-   "got": 30,
-   "new": 30,
+   "got": 35,
+   "new": 35,
    "has_more": false
   }
  ],
@@ -673,8 +673,103 @@
   "matches",
   "has_more"
  ],
- "matchCount": 680,
+ "matchCount": 685,
  "matches": [
+  {
+   "game_id": 14274640,
+   "date": "2026-12-01T19:41:31.5000000Z",
+   "hero_name": "Magebane",
+   "kda": "4/12/16",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 18,
+   "hero_id": 1227,
+   "won": false,
+   "duration": "37:31",
+   "gpm": 449,
+   "net_worth": 16843,
+   "xpm": 496,
+   "rating_change": -17.3,
+   "kills": 4,
+   "deaths": 12,
+   "assists": 16
+  },
+  {
+   "game_id": 14272512,
+   "date": "2026-12-01T18:35:46.3700000Z",
+   "hero_name": "Blacksmith",
+   "kda": "2/7/26",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 21,
+   "hero_id": 480,
+   "won": true,
+   "duration": "54:46",
+   "gpm": 329,
+   "net_worth": 18036,
+   "xpm": 445,
+   "rating_change": 17.4,
+   "kills": 2,
+   "deaths": 7,
+   "assists": 26
+  },
+  {
+   "game_id": 14243764,
+   "date": "2026-11-30T21:11:05.0800000Z",
+   "hero_name": "Klanx",
+   "kda": "14/7/5",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 20,
+   "hero_id": 4264,
+   "won": false,
+   "duration": "34:05",
+   "gpm": 627,
+   "net_worth": 21386,
+   "xpm": 658,
+   "rating_change": -17.7,
+   "kills": 14,
+   "deaths": 7,
+   "assists": 5
+  },
+  {
+   "game_id": 14242492,
+   "date": "2026-11-30T20:26:30.9700000Z",
+   "hero_name": "Legionnaire",
+   "kda": "3/11/17",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 20,
+   "hero_id": 1174,
+   "won": true,
+   "duration": "44:30",
+   "gpm": 440,
+   "net_worth": 19560,
+   "xpm": 471,
+   "rating_change": 17.7,
+   "kills": 3,
+   "deaths": 11,
+   "assists": 17
+  },
+  {
+   "game_id": 14210148,
+   "date": "2026-11-29T20:49:53.1700000Z",
+   "hero_name": "Emerald Warden",
+   "kda": "6/7/20",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 23,
+   "hero_id": 3880,
+   "won": true,
+   "duration": "44:53",
+   "gpm": 569,
+   "net_worth": 25517,
+   "xpm": 630,
+   "rating_change": 19.3,
+   "kills": 6,
+   "deaths": 7,
+   "assists": 20
+  },
   {
    "game_id": 13966648,
    "date": "2026-11-22T21:18:58.1700000Z",
@@ -13213,5 +13308,5 @@
    "assists": 20
   }
  ],
- "fetchedAt": "2026-11-26T14:20Z"
+ "fetchedAt": "2026-12-04T05:31Z"
 }
