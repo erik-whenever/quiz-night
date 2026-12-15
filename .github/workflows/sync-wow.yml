@@ -1,0 +1,34 @@
+name: Hämta WoW Forever-statistik
+
+# Blizzards officiella Profile API (gratis). Dagliga snapshots så att rådet kan fråga
+# om vad som hänt sedan förra quizet (dödsfall, drinkar, resor, kills ...).
+# Kräver repo-secrets BLIZZARD_CLIENT_ID och BLIZZARD_CLIENT_SECRET från develop.battle.net.
+# Utan dem hoppar skriptet över hämtningen utan att gå rött.
+on:
+  schedule:
+    - cron: "23 4 * * *"   # varje morgon
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-wow
+  cancel-in-progress: false
+
+jobs:
+  wow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hämta karaktärer och statistik
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+        run: python3 .github/scripts/hamta_wow.py
+      - name: Checka in om ändrat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add council/data
+          git diff --cached --quiet || (git commit -m "Synk: WoW Forever-statistik" && (git push || (git pull --rebase && git push)))
