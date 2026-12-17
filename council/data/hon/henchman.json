@@ -13,9 +13,9 @@
   "mw_mmr": 1442,
   "last_played": "09/11/2026",
   "gpm": 484,
-  "xpm": 568,
+  "xpm": 569,
   "avg_kda": 3.16,
-  "avg_dpm": 526,
+  "avg_dpm": 527,
   "win_rate": 51.9,
   "matches": 669,
   "total_kills": 4714,
@@ -46,8 +46,8 @@
    },
    {
     "role": "Offlane",
-    "matches": 106,
-    "win_rate": "57%"
+    "matches": 101,
+    "win_rate": "56%"
    }
   ],
   "mmr_history": {
@@ -12940,5 +12940,5 @@
    "assists": 28
   }
  ],
- "fetchedAt": "2026-12-10T20:06Z"
+ "fetchedAt": "2026-12-17T11:13Z"
 }

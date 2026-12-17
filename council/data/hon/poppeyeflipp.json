@@ -8,36 +8,36 @@
   "rank_name": "Vanguard",
   "star_level": 4,
   "is_new_player": false,
-  "mmr": 1613,
-  "foc_mmr": 1613,
+  "mmr": 1622,
+  "foc_mmr": 1622,
   "mw_mmr": 1515,
-  "last_played": "08/12/2026",
+  "last_played": "16/12/2026",
   "gpm": 502,
-  "xpm": 521,
+  "xpm": 522,
   "avg_kda": 4.14,
   "avg_dpm": 521,
   "win_rate": 50.9,
-  "matches": 692,
-  "total_kills": 5223,
-  "total_deaths": 3946,
-  "total_assists": 11128,
-  "total_creep_kills": 68402,
-  "total_neutral_kills": 37527,
-  "total_buybacks": 170,
+  "matches": 697,
+  "total_kills": 5261,
+  "total_deaths": 3982,
+  "total_assists": 11236,
+  "total_creep_kills": 68912,
+  "total_neutral_kills": 37859,
+  "total_buybacks": 172,
   "all_time_record": {
    "mvps": 0,
    "annihilations": 0,
    "smackdowns": 0,
    "killstreak": 21,
-   "wards_placed": 5841,
+   "wards_placed": 5911,
    "wards_destroyed": 0,
-   "gold_earned": 8652422
+   "gold_earned": 8730927
   },
   "top_roles": [
    {
     "role": "Jungle",
-    "matches": 155,
-    "win_rate": "55%"
+    "matches": 156,
+    "win_rate": "56%"
    },
    {
     "role": "Carry",
@@ -46,38 +46,13 @@
    },
    {
     "role": "HardSupport",
-    "matches": 133,
+    "matches": 136,
     "win_rate": "53%"
    }
   ],
   "mmr_history": {
    "foc": {
     "points": [
-     {
-      "game_id": 12954414,
-      "time": "2026-10-25T13:31:51.880000+00:00",
-      "mmr": 1669.9
-     },
-     {
-      "game_id": 12960966,
-      "time": "2026-10-25T15:45:34.730000+00:00",
-      "mmr": 1652.6
-     },
-     {
-      "game_id": 12963478,
-      "time": "2026-10-25T16:32:16.480000+00:00",
-      "mmr": 1670.0
-     },
-     {
-      "game_id": 12965454,
-      "time": "2026-10-25T17:19:02.020000+00:00",
-      "mmr": 1688.1
-     },
-     {
-      "game_id": 12968678,
-      "time": "2026-10-25T18:38:35.490000+00:00",
-      "mmr": 1671.9
-     },
      {
       "game_id": 12970458,
       "time": "2026-10-25T19:42:06.170000+00:00",
@@ -534,9 +509,34 @@
       "mmr": 1631.0
      },
      {
-      "game_id": 14519028,
-      "time": "2026-12-08T20:24:16.570000+00:00",
+      "game_id": 14723020,
+      "time": "2026-12-14T16:57:20.670000+00:00",
       "mmr": 1613.2
+     },
+     {
+      "game_id": 14725816,
+      "time": "2026-12-14T17:58:29.820000+00:00",
+      "mmr": 1595.1
+     },
+     {
+      "game_id": 14727260,
+      "time": "2026-12-14T18:38:04.160000+00:00",
+      "mmr": 1613.4
+     },
+     {
+      "game_id": 14769092,
+      "time": "2026-12-16T01:13:15.750000+00:00",
+      "mmr": 1595.8
+     },
+     {
+      "game_id": 14769592,
+      "time": "2026-12-16T01:48:30.270000+00:00",
+      "mmr": 1614.3
+     },
+     {
+      "game_id": 14769592,
+      "time": "2026-12-16T02:17:00.270000+00:00",
+      "mmr": 1622.1
      }
     ],
     "games": 96
@@ -663,8 +663,8 @@
   {
    "offset": 650,
    "status": 200,
-   "got": 42,
-   "new": 42,
+   "got": 47,
+   "new": 47,
    "has_more": false
   }
  ],
@@ -673,8 +673,103 @@
   "matches",
   "has_more"
  ],
- "matchCount": 692,
+ "matchCount": 697,
  "matches": [
+  {
+   "game_id": 14769592,
+   "date": "2026-12-16T01:48:30.2700000Z",
+   "hero_name": "Voodoo Jester",
+   "kda": "4/3/26",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 15,
+   "hero_id": 2123,
+   "won": true,
+   "duration": "28:30",
+   "gpm": 406,
+   "net_worth": 11559,
+   "xpm": 427,
+   "rating_change": 7.9,
+   "kills": 4,
+   "deaths": 3,
+   "assists": 26
+  },
+  {
+   "game_id": 14769092,
+   "date": "2026-12-16T01:13:15.7500000Z",
+   "hero_name": "Zephyr",
+   "kda": "6/6/16",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 24,
+   "hero_id": 2184,
+   "won": true,
+   "duration": "38:15",
+   "gpm": 666,
+   "net_worth": 25456,
+   "xpm": 788,
+   "rating_change": 18.4,
+   "kills": 6,
+   "deaths": 6,
+   "assists": 16
+  },
+  {
+   "game_id": 14727260,
+   "date": "2026-12-14T18:38:04.1600000Z",
+   "hero_name": "Myrmidon",
+   "kda": "9/7/6",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 13,
+   "hero_id": 1417,
+   "won": false,
+   "duration": "32:04",
+   "gpm": 319,
+   "net_worth": 10219,
+   "xpm": 311,
+   "rating_change": -17.6,
+   "kills": 9,
+   "deaths": 7,
+   "assists": 6
+  },
+  {
+   "game_id": 14725816,
+   "date": "2026-12-14T17:58:29.8200000Z",
+   "hero_name": "Ravenor",
+   "kda": "15/7/29",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 22,
+   "hero_id": 3739,
+   "won": true,
+   "duration": "38:29",
+   "gpm": 618,
+   "net_worth": 23767,
+   "xpm": 680,
+   "rating_change": 18.4,
+   "kills": 15,
+   "deaths": 7,
+   "assists": 29
+  },
+  {
+   "game_id": 14723020,
+   "date": "2026-12-14T16:57:20.6700000Z",
+   "hero_name": "Scout",
+   "kda": "4/13/31",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 25,
+   "hero_id": 1800,
+   "won": false,
+   "duration": "52:20",
+   "gpm": 545,
+   "net_worth": 28499,
+   "xpm": 619,
+   "rating_change": -18.1,
+   "kills": 4,
+   "deaths": 13,
+   "assists": 31
+  },
   {
    "game_id": 14519028,
    "date": "2026-12-08T19:47:08.5700000Z",
@@ -13441,5 +13536,5 @@
    "assists": 20
   }
  ],
- "fetchedAt": "2026-12-10T20:06Z"
+ "fetchedAt": "2026-12-17T11:13Z"
 }
