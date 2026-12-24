@@ -6,42 +6,42 @@
   "name": "Poppeyeflipp",
   "country": "se",
   "rank_name": "Vanguard",
-  "star_level": 4,
+  "star_level": 3,
   "is_new_player": false,
-  "mmr": 1622,
-  "foc_mmr": 1622,
-  "mw_mmr": 1515,
-  "last_played": "16/12/2026",
-  "gpm": 502,
-  "xpm": 522,
-  "avg_kda": 4.14,
-  "avg_dpm": 521,
-  "win_rate": 50.9,
-  "matches": 697,
-  "total_kills": 5261,
-  "total_deaths": 3982,
-  "total_assists": 11236,
-  "total_creep_kills": 68912,
-  "total_neutral_kills": 37859,
-  "total_buybacks": 172,
+  "mmr": 1528,
+  "foc_mmr": 1528,
+  "mw_mmr": 1495,
+  "last_played": "24/12/2026",
+  "gpm": 501,
+  "xpm": 523,
+  "avg_kda": 4.11,
+  "avg_dpm": 519,
+  "win_rate": 50.5,
+  "matches": 705,
+  "total_kills": 5305,
+  "total_deaths": 4065,
+  "total_assists": 11388,
+  "total_creep_kills": 69779,
+  "total_neutral_kills": 38580,
+  "total_buybacks": 178,
   "all_time_record": {
    "mvps": 0,
    "annihilations": 0,
    "smackdowns": 0,
    "killstreak": 21,
-   "wards_placed": 5911,
+   "wards_placed": 5984,
    "wards_destroyed": 0,
-   "gold_earned": 8730927
+   "gold_earned": 8847638
   },
   "top_roles": [
    {
     "role": "Jungle",
-    "matches": 156,
-    "win_rate": "56%"
+    "matches": 159,
+    "win_rate": "55%"
    },
    {
     "role": "Carry",
-    "matches": 146,
+    "matches": 148,
     "win_rate": "49%"
    },
    {
@@ -53,46 +53,6 @@
   "mmr_history": {
    "foc": {
     "points": [
-     {
-      "game_id": 12970458,
-      "time": "2026-10-25T19:42:06.170000+00:00",
-      "mmr": 1688.3
-     },
-     {
-      "game_id": 12972394,
-      "time": "2026-10-25T20:33:09.350000+00:00",
-      "mmr": 1672.0
-     },
-     {
-      "game_id": 12974134,
-      "time": "2026-10-25T21:34:25.230000+00:00",
-      "mmr": 1689.6
-     },
-     {
-      "game_id": 12975762,
-      "time": "2026-10-25T22:57:49.990000+00:00",
-      "mmr": 1706.3
-     },
-     {
-      "game_id": 12977206,
-      "time": "2026-10-26T00:24:43.460000+00:00",
-      "mmr": 1689.7
-     },
-     {
-      "game_id": 12977822,
-      "time": "2026-10-26T01:20:06.050000+00:00",
-      "mmr": 1707.3
-     },
-     {
-      "game_id": 12979378,
-      "time": "2026-10-26T02:46:24.650000+00:00",
-      "mmr": 1720.6
-     },
-     {
-      "game_id": 12992470,
-      "time": "2026-10-26T12:16:04.430000+00:00",
-      "mmr": 1707.1
-     },
      {
       "game_id": 12993490,
       "time": "2026-10-26T12:59:22.070000+00:00",
@@ -534,12 +494,47 @@
       "mmr": 1614.3
      },
      {
-      "game_id": 14769592,
-      "time": "2026-12-16T02:17:00.270000+00:00",
+      "game_id": 14909436,
+      "time": "2026-12-20T04:06:27.480000+00:00",
       "mmr": 1622.1
+     },
+     {
+      "game_id": 14965604,
+      "time": "2026-12-21T15:43:48.400000+00:00",
+      "mmr": 1603.3
+     },
+     {
+      "game_id": 14980068,
+      "time": "2026-12-21T21:57:00.160000+00:00",
+      "mmr": 1584.4
+     },
+     {
+      "game_id": 14981848,
+      "time": "2026-12-21T23:49:10.760000+00:00",
+      "mmr": 1562.6
+     },
+     {
+      "game_id": 15012440,
+      "time": "2026-12-22T20:21:00.370000+00:00",
+      "mmr": 1543.0
+     },
+     {
+      "game_id": 15050780,
+      "time": "2026-12-24T01:57:32.730000+00:00",
+      "mmr": 1559.5
+     },
+     {
+      "game_id": 15052028,
+      "time": "2026-12-24T03:28:44.730000+00:00",
+      "mmr": 1543.3
+     },
+     {
+      "game_id": 15052028,
+      "time": "2026-12-24T04:12:28.730000+00:00",
+      "mmr": 1528.2
      }
     ],
-    "games": 96
+    "games": 95
    },
    "mw": {
     "points": [
@@ -564,12 +559,17 @@
       "mmr": 1495.3
      },
      {
-      "game_id": 13354563,
-      "time": "2026-11-04T20:45:04+00:00",
+      "game_id": 15051636,
+      "time": "2026-12-24T02:40:40.620000+00:00",
       "mmr": 1515.7
+     },
+     {
+      "game_id": 15051636,
+      "time": "2026-12-24T03:00:20.620000+00:00",
+      "mmr": 1495.2
      }
     ],
-    "games": 4
+    "games": 5
    }
   },
   "reputation": {
@@ -663,8 +663,15 @@
   {
    "offset": 650,
    "status": 200,
-   "got": 47,
-   "new": 47,
+   "got": 50,
+   "new": 50,
+   "has_more": true
+  },
+  {
+   "offset": 700,
+   "status": 200,
+   "got": 5,
+   "new": 5,
    "has_more": false
   }
  ],
@@ -673,8 +680,160 @@
   "matches",
   "has_more"
  ],
- "matchCount": 697,
+ "matchCount": 705,
  "matches": [
+  {
+   "game_id": 15052028,
+   "date": "2026-12-24T03:28:44.7300000Z",
+   "hero_name": "Solstice",
+   "kda": "2/11/10",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 21,
+   "hero_id": 1918,
+   "won": false,
+   "duration": "43:44",
+   "gpm": 453,
+   "net_worth": 19810,
+   "xpm": 554,
+   "rating_change": -15.1,
+   "kills": 2,
+   "deaths": 11,
+   "assists": 10
+  },
+  {
+   "game_id": 15051636,
+   "date": "2026-12-24T02:40:40.6200000Z",
+   "hero_name": "Midas",
+   "kda": "6/11/18",
+   "map": "MidWars",
+   "is_ranked": true,
+   "level": 18,
+   "hero_id": 1310,
+   "won": false,
+   "duration": "19:40",
+   "gpm": 782,
+   "net_worth": 15376,
+   "xpm": 710,
+   "rating_change": -20.4,
+   "kills": 6,
+   "deaths": 11,
+   "assists": 18
+  },
+  {
+   "game_id": 15050780,
+   "date": "2026-12-24T01:57:32.7300000Z",
+   "hero_name": "Voodoo Jester",
+   "kda": "2/20/26",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 20,
+   "hero_id": 2123,
+   "won": false,
+   "duration": "43:32",
+   "gpm": 263,
+   "net_worth": 11442,
+   "xpm": 517,
+   "rating_change": -16.3,
+   "kills": 2,
+   "deaths": 20,
+   "assists": 26
+  },
+  {
+   "game_id": 15012440,
+   "date": "2026-12-22T20:21:00.3700000Z",
+   "hero_name": "Zephyr",
+   "kda": "11/4/20",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 24,
+   "hero_id": 2184,
+   "won": true,
+   "duration": "37:00",
+   "gpm": 736,
+   "net_worth": 27241,
+   "xpm": 848,
+   "rating_change": 16.5,
+   "kills": 11,
+   "deaths": 4,
+   "assists": 20
+  },
+  {
+   "game_id": 14981848,
+   "date": "2026-12-21T23:49:10.7600000Z",
+   "hero_name": "Revenant",
+   "kda": "6/4/22",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 24,
+   "hero_id": 3720,
+   "won": false,
+   "duration": "52:10",
+   "gpm": 349,
+   "net_worth": 18212,
+   "xpm": 591,
+   "rating_change": -19.6,
+   "kills": 6,
+   "deaths": 4,
+   "assists": 22
+  },
+  {
+   "game_id": 14980068,
+   "date": "2026-12-21T21:57:00.1600000Z",
+   "hero_name": "Sir Benzington",
+   "kda": "10/12/13",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 23,
+   "hero_id": 1851,
+   "won": false,
+   "duration": "50:00",
+   "gpm": 546,
+   "net_worth": 27284,
+   "xpm": 558,
+   "rating_change": -21.9,
+   "kills": 10,
+   "deaths": 12,
+   "assists": 13
+  },
+  {
+   "game_id": 14965604,
+   "date": "2026-12-21T15:43:48.4000000Z",
+   "hero_name": "Devourer",
+   "kda": "2/12/22",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 22,
+   "hero_id": 641,
+   "won": false,
+   "duration": "44:48",
+   "gpm": 374,
+   "net_worth": 16763,
+   "xpm": 567,
+   "rating_change": -18.9,
+   "kills": 2,
+   "deaths": 12,
+   "assists": 22
+  },
+  {
+   "game_id": 14909436,
+   "date": "2026-12-20T04:06:27.4800000Z",
+   "hero_name": "Solstice",
+   "kda": "5/9/21",
+   "map": "ForestsOfCaldavar",
+   "is_ranked": true,
+   "level": 22,
+   "hero_id": 1918,
+   "won": false,
+   "duration": "44:27",
+   "gpm": 490,
+   "net_worth": 21763,
+   "xpm": 593,
+   "rating_change": -18.8,
+   "kills": 5,
+   "deaths": 9,
+   "assists": 21
+  },
   {
    "game_id": 14769592,
    "date": "2026-12-16T01:48:30.2700000Z",
@@ -13536,5 +13695,5 @@
    "assists": 20
   }
  ],
- "fetchedAt": "2026-12-17T11:13Z"
+ "fetchedAt": "2026-12-24T11:54Z"
 }
